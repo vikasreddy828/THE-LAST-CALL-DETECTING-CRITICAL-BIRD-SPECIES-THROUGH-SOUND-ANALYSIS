@@ -1,0 +1,9 @@
+torch>=1.13
+torchvision
+librosa
+numpy
+scikit-learn
+tqdm
+pandas
+soundfile
+timm

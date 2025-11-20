@@ -1,0 +1,1 @@
+Place your audio files and CSVs here. Example paths in CSV should be relative to data/ (e.g. train/file.wav).

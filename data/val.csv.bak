@@ -1,0 +1,109 @@
+audio_path,labels
+train/Blue_Winged_Pitta/blue_winged_pitta (27).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (4).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (3).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (16).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (23).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (12).mp3,Blue_Winged_Pitta
+train/Brown_Headed_Barbet/brown_headed_barbet (17).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (11).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (3).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (10).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (1).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (9).mp3,Brown_Headed_Barbet
+train/Cattle_Egret/cattle_egret (28).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (4).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (10).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (16).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (1).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (13).mp3,Cattle_Egret
+train/Chicken _Hen/chicken_hen (5).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (23).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (15).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (25).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (22).mp3,Chicken__Hen
+train/Copper_Smith/copper_smith (10).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (14).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (9).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (16).mp3,Copper_Smith
+train/Crow/crow (24).mp3,Crow
+train/Crow/crow (13).mp3,Crow
+train/Crow/crow (6).mp3,Crow
+train/Crow/crow (15).mp3,Crow
+train/Crow/crow (11).mp3,Crow
+train/Crow/crow (16).mp3,Crow
+train/Eurasian_Hoopoe/eurasian_hoopoe (26).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (10).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (2).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (9).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (8).mp3,Eurasian_Hoopoe
+train/Indian_Grey_Hornbill/indian_grey_hornbill (8).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (29).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (10).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (15).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (20).mp3,Indian_Grey_Hornbill
+train/Indian_Roller_Bird/indian_roller_bird (11).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (20).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (10).mp3,Indian_Roller_Bird
+train/Jungle_Babbler/jungler_babbler (4).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (18).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (28).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (13).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (8).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (27).mp3,Jungle_Babbler
+train/King_Fisher/king_fisher (22).mp3,King_Fisher
+train/King_Fisher/king_fisher (24).mp3,King_Fisher
+train/King_Fisher/king_fisher (17).mp3,King_Fisher
+train/King_Fisher/king_fisher (9).mp3,King_Fisher
+train/King_Fisher/king_fisher (16).mp3,King_Fisher
+train/King_Fisher/king_fisher (6).mp3,King_Fisher
+train/Myna/myna (23).mp3,Myna
+train/Myna/myna (24).mp3,Myna
+train/Myna/myna (26).mp3,Myna
+train/Myna/myna (18).mp3,Myna
+train/Peacock/peacock (28).mp3,Peacock
+train/Peacock/peacock (5).mp3,Peacock
+train/Peacock/peacock (14).mp3,Peacock
+train/Peacock/peacock (18).mp3,Peacock
+train/Peacock/peacock (17).mp3,Peacock
+train/Rooster/rooster (24).mp3,Rooster
+train/Rooster/rooster (1).mp3,Rooster
+train/Rooster/rooster (10).mp3,Rooster
+train/Rooster/rooster (22).mp3,Rooster
+train/Rooster/rooster (18).mp3,Rooster
+train/Rooster/rooster (16).mp3,Rooster
+train/Tailor_Bird/tailor_bird (23).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (13).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (5).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (29).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (16).mp3,Tailor_Bird
+train/White_Wagtail/white_wagtain (1).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (28).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (19).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (18).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (8).mp3,White_Wagtail
+train/Chicken _Hen/chicken_hen (11).mp3,Chicken__Hen
+train/Copper_Smith/copper_smith (7).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (21).mp3,Copper_Smith
+train/Eurasian_Hoopoe/eurasian_hoopoe (23).mp3,Eurasian_Hoopoe
+train/Indian_Grey_Hornbill/indian_grey_hornbill (14).mp3,Indian_Grey_Hornbill
+train/Indian_Roller_Bird/indian_roller_bird (22).mp3,Indian_Roller_Bird
+train/Myna/myna (20).mp3,Myna
+train/Myna/myna (21).mp3,Myna
+train/Peacock/peacock (4).mp3,Peacock
+train/Tailor_Bird/tailor_bird (22).mp3,Tailor_Bird
+train/White_Wagtail/white_wagtain (5).mp3,White_Wagtail
+train/Barn_Owl/owl-hooting-223549_copy3.mp3,Barn_Owl
+train/Baya_Weaver/weaverbirds-64195_copy5.mp3,Baya_Weaver
+train/Black_Drongo/033819_blackbird-sounds-76500_copy2.mp3,Black_Drongo
+train/Bulbul/bulbul-bird-call-360568_copy3.mp3,Bulbul
+train/Common Myna/common-nightingale-and-myna-birds-singing-110338_copy6.mp3,Common_Myna
+train/Common_Kingfisher/bird-333090_copy9.mp3,Common_Kingfisher
+train/Greater_Coucal/The Greater Coucal [qMMVRpnZRdU]_copy2.mp3,Greater_Coucal
+train/House_Sparrow/sparrow_copy6.mp3,House_Sparrow
+train/Indian_Koel/indian-cuckoo-call-koel-bird-sound-361462_copy8.mp3,Indian_Koel
+train/Oriental_Magpie_Robin/oriental-magpie-robin-28822.mp3,Oriental_Magpie_Robin
+train/Parakeet/chirping-432407.mp3,Parakeet
+train/Pond_Heron/pond-bear-222305.mp3,Pond_Heron
+train/Purple_Sunbird/birdsintheparkpurplemartins-24365_copy10.mp3,Purple_Sunbird
+train/Spotted_Dove/the-mourning-dove-335483_copy1.mp3,Spotted_Dove

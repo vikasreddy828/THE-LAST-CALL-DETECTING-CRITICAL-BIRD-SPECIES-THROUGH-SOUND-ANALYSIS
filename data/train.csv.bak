@@ -1,0 +1,501 @@
+audio_path,labels
+train/Barn_Owl/owl-hooting-223549_copy6.mp3,Barn_Owl
+train/Barn_Owl/owl-hooting-223549_copy9.mp3,Barn_Owl
+train/Barn_Owl/owl-hooting-223549_copy7.mp3,Barn_Owl
+train/Barn_Owl/owl-hooting-223549_copy5.mp3,Barn_Owl
+train/Barn_Owl/owl-hooting-223549_copy8.mp3,Barn_Owl
+train/Barn_Owl/owl-hooting-223549_copy1.mp3,Barn_Owl
+train/Barn_Owl/owl-hooting-223549_copy10.mp3,Barn_Owl
+train/Barn_Owl/owl-hooting-223549_copy4.mp3,Barn_Owl
+train/Barn_Owl/owl-hooting-223549_copy2.mp3,Barn_Owl
+train/Baya_Weaver/weaverbirds-64195_copy6.mp3,Baya_Weaver
+train/Baya_Weaver/weaverbirds-64195.mp3,Baya_Weaver
+train/Baya_Weaver/weaverbirds-64195_copy7.mp3,Baya_Weaver
+train/Baya_Weaver/weaverbirds-64195_copy10.mp3,Baya_Weaver
+train/Baya_Weaver/weaverbirds-64195_copy8.mp3,Baya_Weaver
+train/Baya_Weaver/weaverbirds-64195_copy9.mp3,Baya_Weaver
+train/Baya_Weaver/weaverbirds-64195_copy4.mp3,Baya_Weaver
+train/Baya_Weaver/weaverbirds-64195_copy2.mp3,Baya_Weaver
+train/Baya_Weaver/weaverbirds-64195_copy1.mp3,Baya_Weaver
+train/Baya_Weaver/weaverbirds-64195_copy3.mp3,Baya_Weaver
+train/Black_Drongo/033819_blackbird-sounds-76500_copy5.mp3,Black_Drongo
+train/Black_Drongo/033819_blackbird-sounds-76500_copy6.mp3,Black_Drongo
+train/Black_Drongo/033819_blackbird-sounds-76500_copy8.mp3,Black_Drongo
+train/Black_Drongo/033819_blackbird-sounds-76500_copy7.mp3,Black_Drongo
+train/Black_Drongo/033819_blackbird-sounds-76500_copy9.mp3,Black_Drongo
+train/Black_Drongo/033819_blackbird-sounds-76500_copy1.mp3,Black_Drongo
+train/Black_Drongo/033819_blackbird-sounds-76500_copy4.mp3,Black_Drongo
+train/Black_Drongo/033819_blackbird-sounds-76500_copy10.mp3,Black_Drongo
+train/Black_Drongo/033819_blackbird-sounds-76500.mp3,Black_Drongo
+train/Black_Drongo/033819_blackbird-sounds-76500_copy3.mp3,Black_Drongo
+train/Blue_Winged_Pitta/blue_winged_pitta (15).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (7).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (21).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (26).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (14).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (8).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (25).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (11).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (18).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (28).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (10).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (6).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (2).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (19).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (20).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (5).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (29) - Copy.mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (24).mp3,Blue_Winged_Pitta
+train/Brown_Headed_Barbet/brown_headed_barbet (21).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (18).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (26).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (27).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (29).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (8).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (23).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (15).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (4).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (19).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (25).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (16).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (12).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (20).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (22).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (13).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (28).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (14).mp3,Brown_Headed_Barbet
+train/Bulbul/bulbul-bird-call-360568_copy6.mp3,Bulbul
+train/Bulbul/bulbul-bird-call-360568_copy5.mp3,Bulbul
+train/Bulbul/bulbul-bird-call-360568.mp3,Bulbul
+train/Bulbul/bulbul-bird-call-360568_copy9.mp3,Bulbul
+train/Bulbul/bulbul-bird-call-360568_copy2.mp3,Bulbul
+train/Bulbul/bulbul-bird-call-360568_copy10.mp3,Bulbul
+train/Bulbul/bulbul-bird-call-360568_copy7.mp3,Bulbul
+train/Bulbul/bulbul-bird-call-360568_copy1.mp3,Bulbul
+train/Bulbul/bulbul-bird-call-360568_copy4.mp3,Bulbul
+train/Bulbul/bulbul-bird-call-360568_copy8.mp3,Bulbul
+train/Cattle_Egret/cattle_egret (27).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (23).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (17).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (19).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (7).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (29).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (5).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (6).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (15).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (9).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (14).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (12).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (22).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (26).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (24).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (3).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (8).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (21).mp3,Cattle_Egret
+train/Chicken _Hen/chicken_hen (10).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (21).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (18).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (12).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (6).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (1).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (29).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (24).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (4).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (13).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (19).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (8).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (3).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (9).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (16).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (14).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (26).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (20).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (28).mp3,Chicken__Hen
+train/Common Myna/common-nightingale-and-myna-birds-singing-110338_copy4.mp3,Common_Myna
+train/Common Myna/common-nightingale-and-myna-birds-singing-110338_copy3.mp3,Common_Myna
+train/Common Myna/common-nightingale-and-myna-birds-singing-110338_copy2.mp3,Common_Myna
+train/Common Myna/common-nightingale-and-myna-birds-singing-110338_copy10.mp3,Common_Myna
+train/Common Myna/common-nightingale-and-myna-birds-singing-110338_copy1.mp3,Common_Myna
+train/Common Myna/common-nightingale-and-myna-birds-singing-110338_copy5.mp3,Common_Myna
+train/Common Myna/common-nightingale-and-myna-birds-singing-110338_copy8.mp3,Common_Myna
+train/Common Myna/common-nightingale-and-myna-birds-singing-110338.mp3,Common_Myna
+train/Common Myna/common-nightingale-and-myna-birds-singing-110338_copy9.mp3,Common_Myna
+train/Common Myna/common-nightingale-and-myna-birds-singing-110338_copy7.mp3,Common_Myna
+train/Common_Kingfisher/bird-333090_copy4.mp3,Common_Kingfisher
+train/Common_Kingfisher/bird-333090_copy3.mp3,Common_Kingfisher
+train/Common_Kingfisher/bird-333090_copy2.mp3,Common_Kingfisher
+train/Common_Kingfisher/bird-333090_copy10.mp3,Common_Kingfisher
+train/Common_Kingfisher/bird-333090_copy5.mp3,Common_Kingfisher
+train/Common_Kingfisher/bird-333090_copy6.mp3,Common_Kingfisher
+train/Common_Kingfisher/bird-333090_copy8.mp3,Common_Kingfisher
+train/Common_Kingfisher/bird-333090_copy7.mp3,Common_Kingfisher
+train/Common_Kingfisher/bird-333090_copy1.mp3,Common_Kingfisher
+train/Common_Kingfisher/bird-333090.mp3,Common_Kingfisher
+train/Copper_Smith/copper_smith (29).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (26).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (24).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (2).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (22).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (5).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (11).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (4).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (18).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (1).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (17).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (12).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (25).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (28).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (27).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (23).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (6).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (15).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (13).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (19).mp3,Copper_Smith
+train/Crow/crow (10).mp3,Crow
+train/Crow/crow (28).mp3,Crow
+train/Crow/crow (18).mp3,Crow
+train/Crow/crow (12).mp3,Crow
+train/Crow/crow (25).mp3,Crow
+train/Crow/crow (7).mp3,Crow
+train/Crow/crow (23).mp3,Crow
+train/Crow/crow (14).mp3,Crow
+train/Crow/crow (1).mp3,Crow
+train/Crow/crow (17).mp3,Crow
+train/Crow/crow (8).mp3,Crow
+train/Crow/crow (27).mp3,Crow
+train/Crow/crow (20).mp3,Crow
+train/Crow/crow (9).mp3,Crow
+train/Crow/crow (3).mp3,Crow
+train/Crow/crow (4).mp3,Crow
+train/Crow/crow (19).mp3,Crow
+train/Crow/crow (29).mp3,Crow
+train/Eurasian_Hoopoe/eurasian_hoopoe (15).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (20).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (14).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (18).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (5).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (6).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (7).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (4).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (11).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (1).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (22).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (16).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (3).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (21).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (24).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (27).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (28).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (12).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (29).mp3,Eurasian_Hoopoe
+train/Greater_Coucal/The Greater Coucal [qMMVRpnZRdU]_copy8.mp3,Greater_Coucal
+train/Greater_Coucal/The Greater Coucal [qMMVRpnZRdU]_copy5.mp3,Greater_Coucal
+train/Greater_Coucal/The Greater Coucal [qMMVRpnZRdU]_copy9.mp3,Greater_Coucal
+train/Greater_Coucal/The Greater Coucal [qMMVRpnZRdU]_copy4.mp3,Greater_Coucal
+train/Greater_Coucal/The Greater Coucal [qMMVRpnZRdU]_copy6.mp3,Greater_Coucal
+train/Greater_Coucal/The Greater Coucal [qMMVRpnZRdU]_copy10.mp3,Greater_Coucal
+train/Greater_Coucal/The Greater Coucal [qMMVRpnZRdU]_copy1.mp3,Greater_Coucal
+train/Greater_Coucal/The Greater Coucal [qMMVRpnZRdU]_copy3.mp3,Greater_Coucal
+train/Greater_Coucal/The Greater Coucal [qMMVRpnZRdU]_copy7.mp3,Greater_Coucal
+train/Greater_Coucal/The Greater Coucal [qMMVRpnZRdU].mp3,Greater_Coucal
+train/House_Sparrow/sparrow_copy8.mp3,House_Sparrow
+train/House_Sparrow/sparrow_copy10.mp3,House_Sparrow
+train/House_Sparrow/sparrow_copy9.mp3,House_Sparrow
+train/House_Sparrow/sparrow_copy1.mp3,House_Sparrow
+train/House_Sparrow/sparrow_copy3.mp3,House_Sparrow
+train/House_Sparrow/sparrow_copy5.mp3,House_Sparrow
+train/House_Sparrow/sparrow_copy2.mp3,House_Sparrow
+train/House_Sparrow/sparrow.mp3,House_Sparrow
+train/House_Sparrow/sparrow_copy4.mp3,House_Sparrow
+train/House_Sparrow/sparrow_copy7.mp3,House_Sparrow
+train/Indian_Grey_Hornbill/indian_grey_hornbill (22).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (4).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (6).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (18).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (26).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (21).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (19).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (1).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (27).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (11).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (17).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (12).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (9).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (2).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (23).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (7).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (13).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (28).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (16).mp3,Indian_Grey_Hornbill
+train/Indian_Koel/indian-cuckoo-call-koel-bird-sound-361462_copy7.mp3,Indian_Koel
+train/Indian_Koel/indian-cuckoo-call-koel-bird-sound-361462_copy4.mp3,Indian_Koel
+train/Indian_Koel/indian-cuckoo-call-koel-bird-sound-361462.mp3,Indian_Koel
+train/Indian_Koel/indian-cuckoo-call-koel-bird-sound-361462_copy3.mp3,Indian_Koel
+train/Indian_Koel/indian-cuckoo-call-koel-bird-sound-361462_copy2.mp3,Indian_Koel
+train/Indian_Koel/indian-cuckoo-call-koel-bird-sound-361462_copy9.mp3,Indian_Koel
+train/Indian_Koel/indian-cuckoo-call-koel-bird-sound-361462_copy10.mp3,Indian_Koel
+train/Indian_Koel/indian-cuckoo-call-koel-bird-sound-361462_copy5.mp3,Indian_Koel
+train/Indian_Koel/indian-cuckoo-call-koel-bird-sound-361462_copy1.mp3,Indian_Koel
+train/Indian_Koel/indian-cuckoo-call-koel-bird-sound-361462_copy6.mp3,Indian_Koel
+train/Indian_Roller_Bird/indian_roller_bird (24).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (12).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (26).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (13).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (19).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (21).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (15).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (23).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (25).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (17).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (27).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (18).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (28).mp3,Indian_Roller_Bird
+train/Jungle_Babbler/jungler_babbler (21).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (3).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (24).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (9).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (16).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (22).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (26).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (20).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (23).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (12).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (17).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (5).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (1).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (19).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (2).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (7).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (15).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (10).mp3,Jungle_Babbler
+train/King_Fisher/king_fisher (18).mp3,King_Fisher
+train/King_Fisher/king_fisher (5).mp3,King_Fisher
+train/King_Fisher/king_fisher (13).mp3,King_Fisher
+train/King_Fisher/king_fisher (26).mp3,King_Fisher
+train/King_Fisher/king_fisher (8).mp3,King_Fisher
+train/King_Fisher/king_fisher (14).mp3,King_Fisher
+train/King_Fisher/king_fisher (28).mp3,King_Fisher
+train/King_Fisher/king_fisher (21).mp3,King_Fisher
+train/King_Fisher/king_fisher (29).mp3,King_Fisher
+train/King_Fisher/king_fisher (2).mp3,King_Fisher
+train/King_Fisher/king_fisher (23).mp3,King_Fisher
+train/King_Fisher/king_fisher (27).mp3,King_Fisher
+train/King_Fisher/king_fisher (15).mp3,King_Fisher
+train/King_Fisher/king_fisher (25).mp3,King_Fisher
+train/King_Fisher/king_fisher (11).mp3,King_Fisher
+train/King_Fisher/king_fisher (20).mp3,King_Fisher
+train/King_Fisher/king_fisher (12).mp3,King_Fisher
+train/King_Fisher/king_fisher (10).mp3,King_Fisher
+train/Myna/myna (9).mp3,Myna
+train/Myna/myna (10).mp3,Myna
+train/Myna/myna (1).mp3,Myna
+train/Myna/myna (16).mp3,Myna
+train/Myna/myna (14).mp3,Myna
+train/Myna/myna (15).mp3,Myna
+train/Myna/myna (2).mp3,Myna
+train/Myna/myna (19).mp3,Myna
+train/Myna/myna (25).mp3,Myna
+train/Myna/myna (5).mp3,Myna
+train/Myna/myna (22).mp3,Myna
+train/Myna/myna (6).mp3,Myna
+train/Myna/myna (11).mp3,Myna
+train/Myna/myna (17).mp3,Myna
+train/Myna/myna (28).mp3,Myna
+train/Myna/myna (27).mp3,Myna
+train/Myna/myna (13).mp3,Myna
+train/Myna/myna (12).mp3,Myna
+train/Myna/myna (8).mp3,Myna
+train/Myna/myna (4).mp3,Myna
+train/Oriental_Magpie_Robin/oriental-magpie-robin-28822_copy3.mp3,Oriental_Magpie_Robin
+train/Oriental_Magpie_Robin/oriental-magpie-robin-28822_copy5.mp3,Oriental_Magpie_Robin
+train/Oriental_Magpie_Robin/oriental-magpie-robin-28822_copy8.mp3,Oriental_Magpie_Robin
+train/Oriental_Magpie_Robin/oriental-magpie-robin-28822_copy6.mp3,Oriental_Magpie_Robin
+train/Oriental_Magpie_Robin/oriental-magpie-robin-28822_copy2.mp3,Oriental_Magpie_Robin
+train/Oriental_Magpie_Robin/oriental-magpie-robin-28822_copy10.mp3,Oriental_Magpie_Robin
+train/Oriental_Magpie_Robin/oriental-magpie-robin-28822_copy7.mp3,Oriental_Magpie_Robin
+train/Oriental_Magpie_Robin/oriental-magpie-robin-28822_copy4.mp3,Oriental_Magpie_Robin
+train/Oriental_Magpie_Robin/oriental-magpie-robin-28822_copy1.mp3,Oriental_Magpie_Robin
+train/Oriental_Magpie_Robin/oriental-magpie-robin-28822_copy9.mp3,Oriental_Magpie_Robin
+train/Parakeet/chirping-432407_copy1.mp3,Parakeet
+train/Parakeet/chirping-432407_copy5.mp3,Parakeet
+train/Parakeet/chirping-432407_copy8.mp3,Parakeet
+train/Parakeet/chirping-432407_copy4.mp3,Parakeet
+train/Parakeet/chirping-432407_copy9.mp3,Parakeet
+train/Parakeet/chirping-432407_copy3.mp3,Parakeet
+train/Parakeet/chirping-432407_copy10.mp3,Parakeet
+train/Parakeet/chirping-432407_copy6.mp3,Parakeet
+train/Parakeet/chirping-432407_copy2.mp3,Parakeet
+train/Parakeet/chirping-432407_copy7.mp3,Parakeet
+train/Peacock/peacock (8).mp3,Peacock
+train/Peacock/peacock (16).mp3,Peacock
+train/Peacock/peacock (12).mp3,Peacock
+train/Peacock/peacock (19).mp3,Peacock
+train/Peacock/peacock (23).mp3,Peacock
+train/Peacock/peacock (20).mp3,Peacock
+train/Peacock/peacock (13).mp3,Peacock
+train/Peacock/peacock (11).mp3,Peacock
+train/Peacock/peacock (15).mp3,Peacock
+train/Peacock/peacock (22).mp3,Peacock
+train/Peacock/peacock (9).mp3,Peacock
+train/Peacock/peacock (7).mp3,Peacock
+train/Peacock/peacock (2).mp3,Peacock
+train/Peacock/peacock (10).mp3,Peacock
+train/Peacock/peacock (3).mp3,Peacock
+train/Peacock/peacock (21).mp3,Peacock
+train/Peacock/peacock (29).mp3,Peacock
+train/Peacock/peacock (24).mp3,Peacock
+train/Peacock/peacock (26).mp3,Peacock
+train/Pond_Heron/pond-bear-222305_copy4.mp3,Pond_Heron
+train/Pond_Heron/pond-bear-222305_copy8.mp3,Pond_Heron
+train/Pond_Heron/pond-bear-222305_copy7.mp3,Pond_Heron
+train/Pond_Heron/pond-bear-222305_copy3.mp3,Pond_Heron
+train/Pond_Heron/pond-bear-222305_copy9.mp3,Pond_Heron
+train/Pond_Heron/pond-bear-222305_copy10.mp3,Pond_Heron
+train/Pond_Heron/pond-bear-222305_copy5.mp3,Pond_Heron
+train/Pond_Heron/pond-bear-222305_copy6.mp3,Pond_Heron
+train/Pond_Heron/pond-bear-222305_copy1.mp3,Pond_Heron
+train/Pond_Heron/pond-bear-222305_copy2.mp3,Pond_Heron
+train/Purple_Sunbird/birdsintheparkpurplemartins-24365_copy3.mp3,Purple_Sunbird
+train/Purple_Sunbird/birdsintheparkpurplemartins-24365_copy5.mp3,Purple_Sunbird
+train/Purple_Sunbird/birdsintheparkpurplemartins-24365_copy1.mp3,Purple_Sunbird
+train/Purple_Sunbird/birdsintheparkpurplemartins-24365_copy9.mp3,Purple_Sunbird
+train/Purple_Sunbird/birdsintheparkpurplemartins-24365_copy2.mp3,Purple_Sunbird
+train/Purple_Sunbird/birdsintheparkpurplemartins-24365_copy4.mp3,Purple_Sunbird
+train/Purple_Sunbird/birdsintheparkpurplemartins-24365.mp3,Purple_Sunbird
+train/Purple_Sunbird/birdsintheparkpurplemartins-24365_copy8.mp3,Purple_Sunbird
+train/Purple_Sunbird/birdsintheparkpurplemartins-24365_copy7.mp3,Purple_Sunbird
+train/Purple_Sunbird/birdsintheparkpurplemartins-24365_copy6.mp3,Purple_Sunbird
+train/Rooster/rooster (3).mp3,Rooster
+train/Rooster/rooster (12).mp3,Rooster
+train/Rooster/rooster (7).mp3,Rooster
+train/Rooster/rooster (19).mp3,Rooster
+train/Rooster/rooster (23).mp3,Rooster
+train/Rooster/rooster (15).mp3,Rooster
+train/Rooster/rooster (29).mp3,Rooster
+train/Rooster/rooster (6).mp3,Rooster
+train/Rooster/rooster (8).mp3,Rooster
+train/Rooster/rooster (9).mp3,Rooster
+train/Rooster/rooster (5).mp3,Rooster
+train/Rooster/rooster (14).mp3,Rooster
+train/Rooster/rooster (2).mp3,Rooster
+train/Rooster/rooster (21).mp3,Rooster
+train/Rooster/rooster (28).mp3,Rooster
+train/Rooster/rooster (27).mp3,Rooster
+train/Rooster/rooster (25).mp3,Rooster
+train/Rooster/rooster (26).mp3,Rooster
+train/Spotted_Dove/the-mourning-dove-335483.mp3,Spotted_Dove
+train/Spotted_Dove/the-mourning-dove-335483_copy4.mp3,Spotted_Dove
+train/Spotted_Dove/the-mourning-dove-335483_copy8.mp3,Spotted_Dove
+train/Spotted_Dove/the-mourning-dove-335483_copy3.mp3,Spotted_Dove
+train/Spotted_Dove/the-mourning-dove-335483_copy5.mp3,Spotted_Dove
+train/Spotted_Dove/the-mourning-dove-335483_copy10.mp3,Spotted_Dove
+train/Spotted_Dove/the-mourning-dove-335483_copy6.mp3,Spotted_Dove
+train/Spotted_Dove/the-mourning-dove-335483_copy7.mp3,Spotted_Dove
+train/Spotted_Dove/the-mourning-dove-335483_copy9.mp3,Spotted_Dove
+train/Spotted_Dove/the-mourning-dove-335483_copy2.mp3,Spotted_Dove
+train/Tailor_Bird/tailor_bird (1).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (2).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (3).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (27).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (7).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (4).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (12).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (6).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (21).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (9).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (15).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (20).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (28).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (26).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (17).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (11).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (25).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (24).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (18).mp3,Tailor_Bird
+train/White_Wagtail/white_wagtain (17).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (13).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (12).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (27).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (22).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (21).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (11).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (9).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (3).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (16).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (26).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (24).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (2).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (20).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (15).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (4).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (25).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (29).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (7).mp3,White_Wagtail
+train/Blue_Winged_Pitta/blue_winged_pitta (13).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (17).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (22).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (1).mp3,Blue_Winged_Pitta
+train/Blue_Winged_Pitta/blue_winged_pitta (9).mp3,Blue_Winged_Pitta
+train/Brown_Headed_Barbet/brown_headed_barbet (7).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (2).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (24).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (6).mp3,Brown_Headed_Barbet
+train/Brown_Headed_Barbet/brown_headed_barbet (5).mp3,Brown_Headed_Barbet
+train/Cattle_Egret/cattle_egret (20).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (11).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (2).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (25).mp3,Cattle_Egret
+train/Cattle_Egret/cattle_egret (18).mp3,Cattle_Egret
+train/Chicken _Hen/chicken_hen (27).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (2).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (17).mp3,Chicken__Hen
+train/Chicken _Hen/chicken_hen (7).mp3,Chicken__Hen
+train/Copper_Smith/copper_smith (8).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (3).mp3,Copper_Smith
+train/Copper_Smith/copper_smith (20).mp3,Copper_Smith
+train/Crow/crow (2).mp3,Crow
+train/Crow/crow (21).mp3,Crow
+train/Crow/crow (5).mp3,Crow
+train/Crow/crow (22).mp3,Crow
+train/Crow/crow (26).mp3,Crow
+train/Eurasian_Hoopoe/eurasian_hoopoe (19).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (25).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (17).mp3,Eurasian_Hoopoe
+train/Eurasian_Hoopoe/eurasian_hoopoe (13).mp3,Eurasian_Hoopoe
+train/Indian_Grey_Hornbill/indian_grey_hornbill (24).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (5).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (25).mp3,Indian_Grey_Hornbill
+train/Indian_Grey_Hornbill/indian_grey_hornbill (3).mp3,Indian_Grey_Hornbill
+train/Indian_Roller_Bird/indian_roller_bird (14).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (16).mp3,Indian_Roller_Bird
+train/Indian_Roller_Bird/indian_roller_bird (29).mp3,Indian_Roller_Bird
+train/Jungle_Babbler/jungler_babbler (25).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (11).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (29).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (14).mp3,Jungle_Babbler
+train/Jungle_Babbler/jungler_babbler (6).mp3,Jungle_Babbler
+train/King_Fisher/king_fisher (4).mp3,King_Fisher
+train/King_Fisher/king_fisher (7).mp3,King_Fisher
+train/King_Fisher/king_fisher (3).mp3,King_Fisher
+train/King_Fisher/king_fisher (1).mp3,King_Fisher
+train/King_Fisher/king_fisher (19).mp3,King_Fisher
+train/Myna/myna (29).mp3,Myna
+train/Myna/myna (3).mp3,Myna
+train/Myna/myna (7).mp3,Myna
+train/Peacock/peacock (27).mp3,Peacock
+train/Peacock/peacock (6).mp3,Peacock
+train/Peacock/peacock (1).mp3,Peacock
+train/Peacock/peacock (25).mp3,Peacock
+train/Rooster/rooster (20).mp3,Rooster
+train/Rooster/rooster (17).mp3,Rooster
+train/Rooster/rooster (11).mp3,Rooster
+train/Rooster/rooster (13).mp3,Rooster
+train/Rooster/rooster (4).mp3,Rooster
+train/Tailor_Bird/tailor_bird (8).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (14).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (19).mp3,Tailor_Bird
+train/Tailor_Bird/tailor_bird (10).mp3,Tailor_Bird
+train/White_Wagtail/white_wagtain (14).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (10).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (23).mp3,White_Wagtail
+train/White_Wagtail/white_wagtain (6).mp3,White_Wagtail

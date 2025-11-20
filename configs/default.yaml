@@ -1,0 +1,22 @@
+data:
+  root: "data"
+  train_csv: "data/train.csv"
+  val_csv: "data/val.csv"
+  sr: 32000
+  duration: 10.0
+
+model:
+  proto_per_class: 5
+  embed_dim: 1024
+
+training:
+  batch_size: 8
+  epochs: 20
+  lr: 1e-4
+  weight_decay: 0.01
+  proj_every: 5
+  cluster_weight: 0.1
+  separation_weight: 0.1
+
+logging:
+  out_dir: "checkpoints"

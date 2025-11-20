@@ -1,0 +1,70 @@
+<!-- 
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>The Last Call !</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 style="text-align: center;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">THE LAST CALL !</h1>
+
+    <div id="drop" class="dropzone">
+      <p>Drag & drop an audio file here, or <button id="chooseBtn">choose a file</button></p>
+      <input id="fileInput" type="file" accept="audio/*" style="display:none" />
+      <p id="filename">No file selected</p>
+    </div>
+
+    <div id="result" class="result" aria-live="polite"></div>
+    <div id="status"></div>
+  </div>
+
+  <script src="/static/bird_predict.js"></script>
+</body>
+</html> -->
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Bird Audio Predictor</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header class="site-header">
+      <h1>The Last Call !</h1>
+    </header>
+
+    <main>
+      <div id="drop" class="dropzone">
+        <p class="drop-text">Drag & drop an audio file here, or</p>
+        <button id="chooseBtn" class="btn">Choose a file</button>
+        <input id="fileInput" type="file" accept="audio/*" style="display:none" />
+        <p id="filename" class="muted" style="color: black;">No file selected</p>
+      </div>
+
+      <!-- Audio player shown after selecting a file -->
+      <audio id="player" controls class="player" style="display:none;"></audio>
+
+      <div id="status" class="status" aria-live="polite"></div>
+
+      <section id="result" class="result" aria-live="polite" hidden>
+        <div class="result-top" id="resultTop"></div>
+        <ul id="predictionsList" class="predictions"></ul>
+        <pre id="debug" class="debug" hidden></pre>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      
+    </footer>
+  </div>
+
+  <script src="/static/bird_predict.js"></script>
+</body>
+</html>
